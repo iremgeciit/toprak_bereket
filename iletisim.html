@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İletişim & Sipariş — Toprak & Bereket</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="../index.html" class="logo">
+        <span class="logo-icon">⊕</span>
+        <span class="logo-text">Toprak <em>&</em> Bereket</span>
+      </a>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="../index.html">Ana Sayfa</a></li>
+        <li><a href="urunler.html">Ürünlerimiz</a></li>
+        <li><a href="gunluk.html">Çiftlik Günlüğü</a></li>
+        <li><a href="kesfet.html">Çiftliği Keşfet</a></li>
+        <li><a href="iletisim.html" class="nav-cta active">İletişim & Sipariş</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <span class="section-tag">Ulaşın, sipariş verin</span>
+    <h1>İletişim & <em>Sipariş</em></h1>
+    <p>Ürün siparişi, çiftlik turu veya her türlü sorunuz için buradayız.</p>
+  </section>
+
+  <section class="contact-page">
+    <div class="contact-layout">
+
+      <!-- SOL: BİLGİ -->
+      <div class="contact-info">
+        <h2>Merhaba, <em>nasıl yardımcı olabiliriz?</em></h2>
+        <p>İster ürün siparişi verin, ister çiftlik turu rezervasyonu yapın, ister sadece merhaba deyin — size en geç 24 saat içinde döneriz.</p>
+
+        <div class="info-blocks">
+          <div class="info-block">
+            <span class="info-block-icon">📍</span>
+            <div class="info-block-text">
+              <h4>Adres</h4>
+              <p>Çamlıbel Mah. Çiftlik Yolu No:12<br>Tire / İzmir, 35900</p>
+            </div>
+          </div>
+          <div class="info-block">
+            <span class="info-block-icon">📞</span>
+            <div class="info-block-text">
+              <h4>Telefon</h4>
+              <p>0232 555 0 187</p>
+            </div>
+          </div>
+          <div class="info-block">
+            <span class="info-block-icon">✉️</span>
+            <div class="info-block-text">
+              <h4>E-posta</h4>
+              <p>merhaba@toprakbereket.com</p>
+            </div>
+          </div>
+          <div class="info-block">
+            <span class="info-block-icon">🚚</span>
+            <div class="info-block-text">
+              <h4>Teslimat</h4>
+              <p>Çarşamba & Cumartesi<br>İzmir ili genelinde ücretsiz</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hours-grid">
+          <h4>Çalışma Saatleri</h4>
+          <div class="hours-row"><span>Pazartesi – Cuma</span><span>07:00 – 19:00</span></div>
+          <div class="hours-row"><span>Cumartesi</span><span>07:00 – 16:00</span></div>
+          <div class="hours-row"><span>Pazar</span><span>Kapalı</span></div>
+        </div>
+
+        <!-- Harita placeholder -->
+        <div style="margin-top:2rem; border-radius:var(--radius); overflow:hidden; border:1px solid var(--border); height:180px; background:linear-gradient(135deg,#1e8449 0%,#27ae60 40%,#2ecc71 100%); display:flex; align-items:center; justify-content:center; flex-direction:column; gap:8px;">
+          <span style="font-size:2.5rem;">🗺️</span>
+          <p style="font-size:0.82rem; color:rgba(255,255,255,0.8); font-weight:500;">Tire, İzmir</p>
+          <p style="font-size:0.72rem; color:rgba(255,255,255,0.55);">38.0892° K, 27.7397° D</p>
+        </div>
+      </div>
+
+      <!-- SAĞ: FORM -->
+      <div class="contact-form-wrap">
+        <div class="form-card">
+          <h3>Mesaj & <em>Sipariş Formu</em></h3>
+          <p>Formu doldurun, sizi arayalım ya da e-posta gönderelim.</p>
+
+          <form id="contactForm">
+
+            <!-- KİŞİSEL BİLGİLER -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="ad">Ad</label>
+                <input type="text" id="ad" name="ad" placeholder="Adınız" required>
+              </div>
+              <div class="form-group">
+                <label for="soyad">Soyad</label>
+                <input type="text" id="soyad" name="soyad" placeholder="Soyadınız" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">E-posta</label>
+                <input type="email" id="email" name="email" placeholder="ornek@mail.com" required>
+              </div>
+              <div class="form-group">
+                <label for="telefon">Telefon</label>
+                <input type="tel" id="telefon" name="telefon" placeholder="05XX XXX XX XX">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="konu">Konu</label>
+              <select id="konu" name="konu">
+                <option value="">Konu seçin...</option>
+                <option>Ürün siparişi</option>
+                <option>Haftalık organik sepet</option>
+                <option>Çiftlik turu rezervasyonu</option>
+                <option>Ekim takvimi talebi</option>
+                <option>Genel soru</option>
+                <option>Diğer</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="mesaj">Mesajınız</label>
+              <textarea id="mesaj" name="mesaj" placeholder="Merhaba, sipariş vermek / sormak istiyorum..." rows="4"></textarea>
+            </div>
+
+            <hr class="form-divider">
+
+            <!-- SİPARİŞ BÖLÜMÜ -->
+            <p class="form-section-title">🛒 Ürün Siparişi (İsteğe Bağlı)</p>
+
+            <div class="form-group">
+              <label for="urun">İlgilenilen Ürün</label>
+              <select id="urun" name="urun">
+                <option value="">Ürün seçin...</option>
+                <optgroup label="Sebzeler">
+                  <option>Salkım Domates</option>
+                  <option>Sivri Salatalık</option>
+                  <option>Kapya Biber</option>
+                  <option>Bebek Ispanak</option>
+                  <option>Kabak</option>
+                  <option>Patlıcan</option>
+                </optgroup>
+                <optgroup label="Meyveler">
+                  <option>Starking Elma</option>
+                  <option>Çilek</option>
+                  <option>Şeftali</option>
+                  <option>Sarılop İncir</option>
+                </optgroup>
+                <optgroup label="Tahıl & Bakliyat">
+                  <option>Siyez Buğdayı</option>
+                  <option>Yeşil Mercimek</option>
+                  <option>Nohut</option>
+                  <option>Ayçiçeği Yağı</option>
+                </optgroup>
+                <optgroup label="Süt Ürünleri">
+                  <option>Çiğ İnek Sütü</option>
+                  <option>Beyaz Peynir</option>
+                  <option>Süzme Yoğurt</option>
+                  <option>Köy Yumurtası</option>
+                </optgroup>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="miktar">Miktar / Ağırlık</label>
+                <input type="text" id="miktar" name="miktar" placeholder="Örn: 2 kg, 5 adet">
+              </div>
+              <div class="form-group">
+                <label for="teslimat">Teslimat Günü</label>
+                <select id="teslimat" name="teslimat">
+                  <option value="">Tercih seçin</option>
+                  <option>Çarşamba</option>
+                  <option>Cumartesi</option>
+                  <option>Fark etmez</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- ÇIFTLIK TURU -->
+            <div class="checkbox-group">
+              <input type="checkbox" id="tur" name="tur">
+              <label for="tur">
+                <strong>Çiftlik turu rezervasyonu yapmak istiyorum.</strong><br>
+                Her Cumartesi 09:00–12:00 arası. Lütfen müsait tarihinizi mesaj kısmına yazın.
+              </label>
+            </div>
+
+            <div class="checkbox-group">
+              <input type="checkbox" id="kvkk" name="kvkk" required>
+              <label for="kvkk">
+                Kişisel verilerimin işlenmesine ve tarafıma iletişim kurulmasına onay veriyorum. (Zorunlu)
+              </label>
+            </div>
+
+            <button type="submit" class="submit-btn">Mesaj & Sipariş Gönder →</button>
+
+          </form>
+        </div>
+
+        <!-- TESLIMAT BİLGİSİ -->
+        <div style="margin-top:1.5rem; padding:1.5rem; background:var(--green-pale); border-radius:var(--radius); border:1px solid var(--green-light);">
+          <h4 style="font-size:0.88rem; color:var(--green); margin-bottom:0.5rem; font-family:'Playfair Display',serif;">📦 Teslimat Hakkında</h4>
+          <p style="font-size:0.82rem; color:var(--text-mid); line-height:1.7;">İzmir ili genelinde Çarşamba ve Cumartesi günleri ücretsiz teslimat yapıyoruz. Minimum sipariş tutarı 200 ₺'dir. Tire ilçesinde her gün teslim alınabilir.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-text">Toprak <em>&</em> Bereket</span>
+        <p>Ege'nin organik kalbi.<br>İzmir, Tire — 1987</p>
+      </div>
+      <div class="footer-links">
+        <h4>Sayfalar</h4>
+        <ul>
+          <li><a href="../index.html">Ana Sayfa</a></li>
+          <li><a href="urunler.html">Ürünlerimiz</a></li>
+          <li><a href="gunluk.html">Çiftlik Günlüğü</a></li>
+          <li><a href="kesfet.html">Çiftliği Keşfet</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>İletişim</h4>
+        <p>📍 Tire / İzmir</p>
+        <p>📞 0232 555 0 187</p>
+        <p>✉ merhaba@toprakbereket.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Toprak & Bereket. Sevgiyle yetiştirildi.</p>
+    </div>
+  </footer>
+
+  <script src="../css/main.js"></script>
+</body>
+</html>

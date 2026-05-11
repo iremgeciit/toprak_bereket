@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ürünlerimiz — Toprak & Bereket</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="../index.html" class="logo">
+        <span class="logo-icon">⊕</span>
+        <span class="logo-text">Toprak <em>&</em> Bereket</span>
+      </a>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="../index.html">Ana Sayfa</a></li>
+        <li><a href="urunler.html" class="active">Ürünlerimiz</a></li>
+        <li><a href="gunluk.html">Çiftlik Günlüğü</a></li>
+        <li><a href="kesfet.html">Çiftliği Keşfet</a></li>
+        <li><a href="iletisim.html" class="nav-cta">İletişim & Sipariş</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- SAYFA HERO -->
+  <section class="page-hero">
+    <span class="section-tag">Tarladan sofraya</span>
+    <h1>Organik <em>Ürünlerimiz</em></h1>
+    <p>120'den fazla ürün, mevsiminde, tarladan 48 saat içinde kapınızda.</p>
+  </section>
+
+  <!-- ÜRÜNLER LAYOUT: SIDEBAR + GRID -->
+  <section class="products-page">
+    <div class="products-layout">
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+        <h3>Kategoriler</h3>
+        <ul class="filter-list">
+          <li><a href="#" class="active" data-cat="all">🌿 Tümü</a></li>
+          <li><a href="#" data-cat="sebze">🥦 Sebzeler</a></li>
+          <li><a href="#" data-cat="meyve">🍎 Meyveler</a></li>
+          <li><a href="#" data-cat="tahil">🌾 Tahıl & Bakliyat</a></li>
+          <li><a href="#" data-cat="sut">🥛 Süt Ürünleri</a></li>
+        </ul>
+
+        <h3>Mevsim</h3>
+        <div class="season-filters">
+          <button class="season-btn active">🌸 İlkbahar</button>
+          <button class="season-btn">☀️ Yaz</button>
+          <button class="season-btn">🍂 Sonbahar</button>
+          <button class="season-btn">❄️ Kış</button>
+        </div>
+
+        <div style="margin-top:2rem; padding:1.2rem; background:var(--green-pale); border-radius:12px;">
+          <p style="font-size:0.78rem; color:var(--green); font-weight:500; margin-bottom:6px;">📦 Haftalık Sepet</p>
+          <p style="font-size:0.82rem; color:var(--text-mid); line-height:1.6;">Sezon seçkimizden her hafta hazırlanmış organik sepet sipariş edebilirsiniz.</p>
+          <a href="iletisim.html" class="btn-mini" style="display:inline-block; margin-top:10px;">Sipariş ver →</a>
+        </div>
+      </aside>
+
+      <!-- ÜRÜN LİSTESİ -->
+      <main class="products-main">
+
+        <!-- SEBZELER -->
+        <div class="products-category" data-cat="sebze">
+          <h2 class="category-title">🥦 Sebzeler</h2>
+          <div class="products-grid-4">
+            <div class="product-card">
+              <div class="product-img product-img--tomato">
+                <span class="harvest-badge">2 gün önce</span>
+                <span class="season-tag season-tag--spring">İlkbahar</span>
+              </div>
+              <div class="product-info">
+                <h4>Salkım Domates</h4>
+                <p class="product-origin">Kuzey Tarla, 3. Parsel</p>
+                <div class="product-footer">
+                  <span class="product-price">₺45 / kg</span>
+                  <a href="iletisim.html" class="btn-mini">Sipariş</a>
+                </div>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="product-img product-img--cucumber">
+                <span class="harvest-badge">1 gün önce</span>
+                <span class="season-tag season-tag--spring">İlkbahar</span>
+              </div>
+              <div class="product-info">
+                <h4>Sivri Salatalık</h4>
+                <p class="product-origin">Güney Sera, 1. Bölüm</p>
+                <div class="product-footer">
+                  <span class="product-price">₺28 / kg</span>
+                  <a href="iletisim.html" class="btn-mini">Sipariş</a>
+                </div>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="product-img product-img--pepper">
+                <span class="harvest-badge">3 gün önce</span>
+                <span class="season-tag season-tag--spring">İlkbahar</span>
+              </div>
+              <div class="product-info">
+                <h4>Kapya Biber</h4>
+                <p class="product-origin">Doğu Tarla, 2. Parsel</p>
+                <div class="product-footer">
+                  <span class="product-price">₺38 / kg</span>
+                  <a href="iletisim.html" class="btn-mini">Sipariş</a>
+                </div>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="product-img product-img--spinach">
+                <span class="harvest-badge">Bugün</span>
+                <span class="season-tag season-tag--spring">İlkbahar</span>
+              </div>
+              <div class="product-info">
+                <h4>Bebek Ispanak</h4>
+                <p class="product-origin">Kuzey Tarla, 1. Parsel</p>
+                <div class="product-footer">
+                  <span class="product-price">₺22 / demet</span>
+                  <a href="iletisim.html" class="btn-mini">Sipariş</a>
+                </div>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="product-img product-img--zucchini">
+                <span class="harvest-badge">2 gün önce</span>
+                <span class="season-tag season-tag--summer">Yaz</span>
+              </div>
+              <div class="product-info">
+                <h4>Kabak</h4>
+                <p class="product-origin">Batı Tarla, 1. Parsel</p>
+                <div class="product-footer">
+                  <span class="product-price">₺18 / kg</span>
+                  <a href="iletisim.html" class="btn-mini">Sipariş</a>
+                </div>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="product-img product-img--eggplant">
+                <span class="harvest-badge">4 gün önce</span>
+                <span class="season-tag season-tag--summer">Yaz</span>
+              </div>
+              <div class="product-info">
+                <h4>Patlıcan</h4>
+                <p class="product-origin">Güney Tarla, 3. Parsel</p>
+                <div class="product-footer">
+                  <span class="product-price">₺32 / kg</span>
+                  <a href="iletisim.html" class="btn-mini">Sipariş</a>
+                </div>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="product-img product-img--lettuce">
+                <span class="harvest-badge">Bugün</span>
+                <span class="season-tag season-tag--spring">İlkbahar</span>
+              </div>
+              <div class="product-info">
+                <h4>Marul</h4>
+                <p class="product-origin">Kuzey Sera, 2. Bölüm</p>
+                <div class="product-footer">
+                  <span class="product-price">₺15 / baş</span>
+                  <a href="iletisim.html" class="btn-mini">Sipariş</a>
+                </div>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="product-img product-img--corn">
+                <span class="harvest-badge">1 gün önce</span>
+                <span class="season-tag season-tag--summer">Yaz</span>
+              </div>
+              <div class="product-info">
+                <h4>Tatlı Mısır</h4>
+                <p class="product-origin">Doğu Tarla, 4. Parsel</p>
+                <div class="product-footer">
+                  <span class="product-price">₺12 / adet</span>
+                  <a href="iletisim.html" class="btn-mini">Sipariş</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- MEYVELER -->
+        <div class="products-category" data-cat="meyve">
+          <h2 class="category-title">🍎 Meyveler</h2>
+          <div class="products-grid-4">
+            <div class="product-card">
+              <div class="product-img product-img--apple">
+                <span class="harvest-badge">3 gün önce</span>
+                <span class="season-tag season-tag--autumn">Sonbahar</span>
+              </div>
+              <div class="product-info">
+                <h4>Starking Elma</h4>
+                <p class="product-origin">Bahçe, Blok A</p>
+                <div class="product-footer">
+                  <span class="product-price">₺35 / kg</span>
+                  <a href="iletisim.html" class="btn-mini">Sipariş</a>
+                </div>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="product-img product-img--strawberry">
+                <span class="harvest-badge">Bugün</span>
+                <span class="season-tag season-tag--spring">İlkbahar</span>
+              </div>
+              <div class="product-info">
+                <h4>Çilek</h4>
+                <p class="product-origin">Sera Bahçesi, B Blok</p>
+                <div class="product-footer">
+                  <span class="product-price">₺65 / kg</span>
+                  <a href="iletisim.html" class="btn-mini">Sipariş</a>
+                </div>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="product-img product-img--peach">
+                <span class="harvest-badge">2 gün önce</span>
+                <span class="season-tag season-tag--summer">Yaz</span>
+              </div>
+              <div class="product-info">
+                <h4>J.H. Hale Şeftali</h4>
+                <p class="product-origin">Bahçe, Blok C</p>
+                <div class="product-footer">
+                  <span class="product-price">₺42 / kg</span>
+                  <a href="iletisim.html" class="btn-mini">Sipariş</a>
+                </div>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="product-img product-img--fig">
+                <span class="harvest-badge">1 gün önce</span>
+                <span class="season-tag season-tag--summer">Yaz</span>
+              </div>
+              <div class="product-info">
+                <h4>Sarılop İncir</h4>
+                <p class="product-origin">Ege Bahçesi, D Blok</p>
+                <div class="product-footer">
+                  <span class="product-price">₺80 / kg</span>
+                  <a href="iletisim.html" class="btn-mini">Sipariş</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAHIL & BAKLİYAT -->
+        <div class="products-category" data-cat="tahil">
+          <h2 class="category-title">🌾 Tahıl & Bakliyat</h2>
+          <div class="products-grid-4">
+            <div class="product-card">
+              <div class="product-img product-img--wheat">
+                <span class="harvest-badge">Bu yıl hasadı</span>
+                <span class="season-tag season-tag--summer">Yaz</span>
+              </div>
+              <div class="product-info">
+                <h4>Siyez Buğdayı</h4>
+                <p class="product-origin">Merkez Tarla, 2 kg paket</p>
+                <div class="product-footer">
+                  <span class="product-price">₺95 / 2kg</span>
+                  <a href="iletisim.html" class="btn-mini">Sipariş</a>
+                </div>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="product-img product-img--lentil">
+                <span class="harvest-badge">Bu yıl hasadı</span>
+                <span class="season-tag season-tag--autumn">Sonbahar</span>
+              </div>
+              <div class="product-info">
+                <h4>Yeşil Mercimek</h4>
+                <p class="product-origin">Güney Tarla, 1 kg paket</p>
+                <div class="product-footer">
+                  <span class="product-price">₺55 / kg</span>
+                  <a href="iletisim.html" class="btn-mini">Sipariş</a>
+                </div>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="product-img product-img--chickpea">
+                <span class="harvest-badge">Bu yıl hasadı</span>
+                <span class="season-tag season-tag--autumn">Sonbahar</span>
+              </div>
+              <div class="product-info">
+                <h4>Nohut</h4>
+                <p class="product-origin">Doğu Tarla, 1 kg paket</p>
+                <div class="product-footer">
+                  <span class="product-price">₺60 / kg</span>
+                  <a href="iletisim.html" class="btn-mini">Sipariş</a>
+                </div>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="product-img product-img--sunflower">
+                <span class="harvest-badge">Bu yıl hasadı</span>
+                <span class="season-tag season-tag--summer">Yaz</span>
+              </div>
+              <div class="product-info">
+                <h4>Ayçiçeği Yağı</h4>
+                <p class="product-origin">Soğuk sıkım, 1 lt şişe</p>
+                <div class="product-footer">
+                  <span class="product-price">₺180 / lt</span>
+                  <a href="iletisim.html" class="btn-mini">Sipariş</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SÜT ÜRÜNLERİ -->
+        <div class="products-category" data-cat="sut">
+          <h2 class="category-title">🥛 Süt Ürünleri</h2>
+          <div class="products-grid-4">
+            <div class="product-card">
+              <div class="product-img product-img--milk">
+                <span class="harvest-badge">Bugün sabah</span>
+                <span class="season-tag season-tag--spring">Taze</span>
+              </div>
+              <div class="product-info">
+                <h4>Çiğ İnek Sütü</h4>
+                <p class="product-origin">Ahır, 1 litre cam şişe</p>
+                <div class="product-footer">
+                  <span class="product-price">₺45 / lt</span>
+                  <a href="iletisim.html" class="btn-mini">Sipariş</a>
+                </div>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="product-img product-img--cheese">
+                <span class="harvest-badge">3 gün önce</span>
+                <span class="season-tag season-tag--spring">Taze</span>
+              </div>
+              <div class="product-info">
+                <h4>Beyaz Peynir</h4>
+                <p class="product-origin">Çiftlik yapımı, yarım yağlı</p>
+                <div class="product-footer">
+                  <span class="product-price">₺220 / kg</span>
+                  <a href="iletisim.html" class="btn-mini">Sipariş</a>
+                </div>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="product-img product-img--yogurt">
+                <span class="harvest-badge">Dün yapıldı</span>
+                <span class="season-tag season-tag--spring">Taze</span>
+              </div>
+              <div class="product-info">
+                <h4>Süzme Yoğurt</h4>
+                <p class="product-origin">Çiftlik yapımı, 500 gr</p>
+                <div class="product-footer">
+                  <span class="product-price">₺75 / 500g</span>
+                  <a href="iletisim.html" class="btn-mini">Sipariş</a>
+                </div>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="product-img product-img--egg">
+                <span class="harvest-badge">Bugün</span>
+                <span class="season-tag season-tag--spring">Taze</span>
+              </div>
+              <div class="product-info">
+                <h4>Köy Yumurtası</h4>
+                <p class="product-origin">Serbest gezen tavuk, 10'lu</p>
+                <div class="product-footer">
+                  <span class="product-price">₺85 / 10'lu</span>
+                  <a href="iletisim.html" class="btn-mini">Sipariş</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </main>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-text">Toprak <em>&</em> Bereket</span>
+        <p>Ege'nin organik kalbi.<br>İzmir, Tire — 1987</p>
+      </div>
+      <div class="footer-links">
+        <h4>Sayfalar</h4>
+        <ul>
+          <li><a href="../index.html">Ana Sayfa</a></li>
+          <li><a href="urunler.html">Ürünlerimiz</a></li>
+          <li><a href="gunluk.html">Çiftlik Günlüğü</a></li>
+          <li><a href="kesfet.html">Çiftliği Keşfet</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>İletişim</h4>
+        <p>📍 Tire / İzmir</p>
+        <p>📞 0232 555 0 187</p>
+        <p>✉ merhaba@toprakbereket.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Toprak & Bereket. Sevgiyle yetiştirildi.</p>
+    </div>
+  </footer>
+
+  <script src="../css/main.js"></script>
+</body>
+</html>
